@@ -12,4 +12,5 @@ This is a simple command-line calculator application built using **Python** 🐍
   3. ▶️ Run the file using the following command:
   ```bash
      python "Simple Calculator Project.py"
-  ``` 4. 🔢 Follow the on-screen instructions to enter and choose an operation!
+  ```
+   4. 🔢 Follow the on-screen instructions to enter and choose an operation!
